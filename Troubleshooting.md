@@ -1,4 +1,4 @@
-[test](#problem)
+[Trying to play a replay causes a Bugsplat](#trying-to-play-a-replay-causes-a-bugsplat)
 
-## Problem
+## Trying to play a replay causes a Bugsplat
 answer
