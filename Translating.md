@@ -1,1 +1,20 @@
-test
+Thank you for making translation contributions to ReplayBook! Currently ReplayBook does not have any multi-language support, so any help - including partial translations - is appreciated!
+
+## Getting started
+Create your fork of this repository by pressing the Fork button on the top on this page. This will create a copy of everything for you to edit.
+
+All the text displayed by ReplayBook is contained in one strings file: `ReplayBook/Rofl.UI.Main/Resources/Strings.xaml`. The file is in XML format, so the text that would need to be translated is between the two tags. 
+
+For example, here is how it would look translating a single value:
+```xml
+<string:String x:Key="KeyValue">Hello World!</string:String>
+```
+```xml
+<string:String x:Key="KeyValue">你好世界</string:String>
+```
+It is important to keep the `x:Key` value untouched as ReplayBook uses that to find the text value.
+
+I recommend you create a copy of the strings file and add the language you are translating to the filename. e.g: `Strings.xml` -> `Strings_zh.xml`. Take a look at these [language codes](https://www.w3schools.com/tags/ref_language_codes.asp) to use in the filename.
+
+## Pushing your contribution
+Once you are finished with your contribution and have committed it into your fork on GitHub. Create a new [Pull Request](https://github.com/fraxiinus/ReplayBook/pulls) to request to have your contribution added to ReplayBook.
