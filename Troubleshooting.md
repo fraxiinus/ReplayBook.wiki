@@ -1,4 +1,4 @@
-[test](problem)
+[test](#problem)
 
 ## Problem
 answer
