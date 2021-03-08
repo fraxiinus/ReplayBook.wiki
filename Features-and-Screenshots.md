@@ -3,6 +3,7 @@
 
 ## Add your backups to play replays from old patches
 Backup your League of Legends patches! Use the "Scan Folders for Executables" button to quickly and easily add your backups to ReplayBook. The program will then automatically play the replay with the correct backup patch!
+
 ![Executables screenshot](images/features_screenshots/1_executables_view.png)
 
 Replays without a corresponding patch registered will have the patch highlighted in Yellow/Red and be unplayable.
