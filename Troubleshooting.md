@@ -1,10 +1,10 @@
 Having a problem that is not described here? Check the `logs` folder were you saved ReplayBook for any error logs. Create a new [issue](https://github.com/fraxiinus/ReplayBook/issues) or message the [Discord server](https://discord.gg/c33Rc5J).
 
-# Index
-* [ReplayBook is not saving settings](#replayBook-is-not-saving-settings)
-* [ReplayBook will not open](#replayBook-will-not-open)
-* [Playing replays causes a Bugsplat](#playing-replays-causes-a-bugsplat)
-* [Playing replays crashes with missing stub.dll](#playing-replays-crashes-with-missing-stubdll)
+**Index**
+- [ReplayBook is not saving settings](#replaybook-is-not-saving-settings)
+- [ReplayBook will not open](#replaybook-will-not-open)
+- [Playing replays causes a Bugsplat](#playing-replays-causes-a-bugsplat)
+- [Playing replays crashes with missing stub.dll](#playing-replays-crashes-with-missing-stubdll)
 
 ## ReplayBook is not saving settings
 Check if the ReplayBook folder is read-only. ReplayBook needs to be able to create and edit files in that folder in order to save its settings.
