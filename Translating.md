@@ -1,7 +1,7 @@
 Thank you for making translation contributions to ReplayBook! Any help - including partial translations - is appreciated!
 | **Language**           | **Status** | **Contributor(s)** |
 |--------------------|--------------------|-------------|
-| Chinese Simplified | Mostly translated  | ASTWY |
+| Chinese Simplified - 简体中文 | Mostly translated  | ASTWY |
 
 ## Getting started
 Create your fork of this repository by pressing the Fork button on the top on this page. This will create a copy of everything for you to edit.
