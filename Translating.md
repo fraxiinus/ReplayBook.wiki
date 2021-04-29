@@ -16,7 +16,8 @@ For example, here is how it would look translating a single value:
 ```xml
 <string:String x:Key="KeyValue">你好世界</string:String>
 ```
-It is important to keep the `x:Key` value untouched as ReplayBook uses that to find the text value.
+It is important to keep the `x:Key` value untouched as ReplayBook uses that to find the text value. 
+There also might be special characters in the strings, if you come across one, just translate around that character. Special characters in strings are usually used for string replacement in the program.
 
 I recommend you create a copy of the strings file and add the language you are translating to the filename. e.g: `en.xml` -> `zh_Hans.xml`. Take a look at these [language codes](https://www.w3schools.com/tags/ref_language_codes.asp) to use in the filename.
 
