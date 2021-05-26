@@ -39,6 +39,7 @@ Go to where you saved ReplayBook and delete the `cache` folder. If that doesn't 
 
 ## Playing replays causes a Bugsplat
 Check that you have the locale set correctly for your League of Legends executable. By default, ReplayBook uses the locale you selected during the setup process. If you game is in a different locale, you need to tell ReplayBook by going to the settings (Gear icon) -> Executables -> Edit your executable under `Register Executables` and change the `Locale` value to your language.
+If you downloaded a backup from replays.xyz, change the locale to 'EnglishUS en_US'
 
 ![Change Executable Locale](images/troubleshooting/3_change_executable_locale.png)
 
