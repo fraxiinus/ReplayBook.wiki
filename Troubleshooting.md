@@ -1,11 +1,26 @@
 Still having problems, or have a problem that is not described here? Check the `logs` folder were you saved ReplayBook for any error logs. Create a new [discussion](https://github.com/fraxiinus/ReplayBook/discussions/new) or message the [Discord server](https://discord.gg/c33Rc5J).
 
 **Index**
+- [Play button disabled, cannot play this replay or unsupported](#play-button-disabled-cannot-play-this-replay-or-unsupported)
 - [ReplayBook does not load any replays](#replaybook-does-not-load-any-replays)
 - [ReplayBook is not saving settings](#replaybook-is-not-saving-settings)
 - [ReplayBook will not open](#replaybook-will-not-open)
 - [Playing replays causes a Bugsplat](#playing-replays-causes-a-bugsplat)
 - [Playing replays crashes with missing stub.dll](#playing-replays-crashes-with-missing-stubdll)
+
+## Play button disabled, cannot play this replay or unsupported
+![Can not play replay](images/troubleshooting/5_can_not_play_replay.png)
+![Unsupported replay](images/troubleshooting/7_unsupported_replay.png)
+
+Make sure you have registered your installation(s) of League of Legends with ReplayBook. **In order to play a replay from an old patch, you need a copy of that exact patch on your computer.** If you do not have a backup, try looking for a download online, or from someone you know.
+1. Go to settings (gear icon) -> Executables -> `Add` button under `Executable Source Folders`. 
+2. Select the folder you store your League of Legends installation(s). 
+3. Lastly, press the `Scan Folders for Executables` button and your executables should be registered with ReplayBook.
+
+![Add executable folder](images/troubleshooting/6_add_executable_folder.png)
+
+
+If the scan folder does not work, you can try manually registering your executable in the `Registered Executables` section below.
 
 ## ReplayBook does not load any replays
 Add your replay folder to ReplayBook by going to settings (gear icon) -> Replays -> `Add` button under `Replay Source Folders`. Close the settings window and ReplayBook will search your newly added folder.
