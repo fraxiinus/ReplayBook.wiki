@@ -2,7 +2,7 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 | **Language**           | **Status** | **Contributor(s)** |
 |--------------------|--------------------|-------------|
 | Chinese Simplified - 简体中文 | Mostly translated  | @ASTWY |
-| German - Deutsch | Fully translated  | @FlorianHugCH |
+| German - Deutsch | Mostly translated  | @FlorianHugCH |
 
 ## Getting started
 Create your fork of this repository by pressing the Fork button on the top on this page. This will create a copy of everything for you to edit.
@@ -22,4 +22,4 @@ There also might be special characters in the strings, if you come across one, j
 I recommend you create a copy of the strings file and add the language you are translating to the filename. e.g: `en.xml` -> `zh_Hans.xml`. Take a look at these [language codes](https://www.w3schools.com/tags/ref_language_codes.asp) to use in the filename.
 
 ## Pushing your contribution
-Once you are finished with your contribution and have committed it into your fork on GitHub. Create a new [Pull Request](https://github.com/fraxiinus/ReplayBook/pulls) to request to have your contribution added to ReplayBook.
+Once you are finished with your contribution and have committed it into your fork on GitHub. Be sure to delete any keys that were not translated, as that makes future translating easier. Create a new [Pull Request](https://github.com/fraxiinus/ReplayBook/pulls) to request to have your contribution added to ReplayBook.
