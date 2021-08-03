@@ -1,7 +1,7 @@
 Thank you for making translation contributions to ReplayBook! Any help - including partial translations - is appreciated!
 | **Language**           | **Status** | **Contributor(s)** |
 |--------------------|--------------------|-------------|
-| Chinese Simplified - 简体中文 | Mostly translated  | @ASTWY |
+| Chinese Simplified - 简体中文 | Mostly translated  | @ASTWY, @awter |
 | German - Deutsch | Mostly translated  | @FlorianHugCH |
 
 ## Getting started
