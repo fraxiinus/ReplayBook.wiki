@@ -5,6 +5,7 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 | **Language**           | **Status** | **Contributor(s)** |
 |--------------------|--------------------|-------------|
 | Chinese Simplified - 简体中文 | Fully translated  | @ASTWY, @awter |
+| Spanish - Español | Fully translated | @Catinaxo |
 | German - Deutsch | Mostly translated  | @FlorianHugCH |
 
 ## Getting started
