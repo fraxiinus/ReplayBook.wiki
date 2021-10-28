@@ -4,9 +4,11 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 
 | **Language**           | **Status** | **Contributor(s)** |
 |--------------------|--------------------|-------------|
-| Chinese Simplified - 简体中文 | Fully translated  | @ASTWY, @awter |
-| Spanish - Español | Fully translated | @Catinaxo |
+| Chinese Simplified - 简体中文 | Mostly translated  | @ASTWY, @awter |
+| Spanish - Español | Mostly translated  | @Catinaxo |
 | German - Deutsch | Mostly translated  | @FlorianHugCH |
+
+See the status of translations on the [Translation Status](https://github.com/fraxiinus/ReplayBook/wiki/Translation-Status) page.
 
 ## Getting started
 
