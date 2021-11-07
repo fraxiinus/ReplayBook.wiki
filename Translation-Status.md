@@ -1,4 +1,4 @@
-Updated 2021-10-27
+Updated 2021-11-07
 
 |key                                          |en.xaml|de.xaml|es.xaml|zh-Hans.xaml|
 |---------------------------------------------|-------|-------|-------|------------|
@@ -87,7 +87,6 @@ Updated 2021-10-27
 |AppearanceThemeResetColorText                | ✔     | ✔     | ✔     | ✔          |
 |AppearanceThemeDefaultAccentNote             | ✔     | ✔     | ✔     | ✔          |
 |AppearanceThemeCustomAccentNote              | ✔     | ✔     | ✔     | ✔          |
-|ExecutableDefaultLocaleLabelText             | ✔     | ✔     | ✔     | ✔          |
 |ExecutableFoldersLabelText                   | ✔     | ✔     | ✔     | ✔          |
 |ExecutableFoldersInfoText                    | ✔     | ✔     | ✔     | ✔          |
 |ExecutableFoldersSearchButtonText            | ✔     | ✔     | ✔     | ✔          |
@@ -262,6 +261,7 @@ Updated 2021-10-27
 |DateDesc                                     | ✔     | ✔     | ✔     | ✔          |
 |SizeAsc                                      | ✔     | ✔     | ✔     | ✔          |
 |SizeDesc                                     | ✔     | ✔     | ✔     | ✔          |
+|OpenNewWindow                                | ✔     | ❌     | ❌     | ❌          |
 |OpenContainingFolder                         | ✔     | ✔     | ✔     | ✔          |
 |ExportReplayData                             | ✔     | ✔     | ✔     | ✔          |
 |RenameReplayFile                             | ✔     | ✔     | ✔     | ✔          |
