@@ -7,6 +7,7 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 | Chinese Simplified - 简体中文 | 88% complete | @ASTWY, @awter |
 | French - Français | 100% complete | @grog12 |
 | German - Deutsch | 87% complete | @FlorianHugCH |
+| Portuguese - Português | 100% complete | @feikname |
 | Spanish - Español | 88% complete | @Catinaxo |
 
 See the status of translations on the [Translation Status](https://github.com/fraxiinus/ReplayBook/wiki/Translation-Status) page.
