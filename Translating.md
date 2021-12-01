@@ -47,6 +47,24 @@ python "compare-strings.py" `
     ..\Rofl.UI.Main\Resources\Strings\en.xaml
 ```
 
+By default the tool returns a summary which contains the each translation status as a fraction. You can request different formats using the `-format` argument. To get a JSON object of all missing values, use `-format json` like this:
+
+```powershell
+python "compare-strings.py" `
+    -format json
+    ..\Rofl.UI.Main\Resources\Strings `
+    ..\Rofl.UI.Main\Resources\Strings\en.xaml
+```
+
+To get a complete table of all values, use the `-format csv` option:
+
+```powershell
+python "compare-strings.py" `
+    -format csv
+    ..\Rofl.UI.Main\Resources\Strings `
+    ..\Rofl.UI.Main\Resources\Strings\en.xaml
+```
+
 ## Pushing your contribution
 
 Once you are finished with your contribution and have committed it into your fork on GitHub. Be sure to delete any keys that were not translated, as that makes future translating easier. Create a new [Pull Request](https://github.com/fraxiinus/ReplayBook/pulls) to request to have your contribution added to ReplayBook.
