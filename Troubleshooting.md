@@ -10,6 +10,7 @@ Still having problems, or have a problem that is not described here? Check the `
 - [Playing replays causes a Bugsplat](#playing-replays-causes-a-bugsplat)
 - [Playing replays crashes with missing stub.dll](#playing-replays-crashes-with-missing-stubdll)
 - [Playing replays crashes with critical error](#playing-replays-crashes-with-critical-error)
+- [League of Legends "Failed to open replay. The game will now exit." error](#league-of-legends-failed-to-open-replay-the-game-will-now-exit-error)
 
 ## Play button disabled, cannot play this replay or unsupported
 
@@ -70,3 +71,12 @@ Double check the League of Legends executable you are using. This error is cause
 If you downloaded a backup from replays.xyz, try extracting it again. If that doesn't work, try downloading it again.
 
 ![League Error screenshot](images/troubleshooting/8_league_error.png)
+
+## League of Legends "Failed to open replay. The game will now exit." error
+
+Check the following:
+
+1. Does your Windows username have accent marks (for example: â, ê, ô) or any other special characters?  
+If you do, you will need to rename your Windows user folder, or create a new user that does not have any accent marks in the name.
+2. Is the replay file corrupted? Try giving it to someone else and see if they can play it successfully.
+3. Is the League of Legends installation incomplete? Try using a backup from replays.xyz and see if it works.
