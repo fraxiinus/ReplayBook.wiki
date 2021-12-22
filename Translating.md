@@ -16,7 +16,7 @@ See the status of translations on the [Translation Status](https://github.com/fr
 
 Create your fork of this repository by pressing the Fork button on the top of the repository page. This will create a copy of everything for you to edit.
 
-All the text displayed by ReplayBook is contained in one strings file: `ReplayBook/Rofl.UI.Main/Resources/Strings/en.xaml`. The file is in XML format, so the text that would need to be translated is between the two tags.
+All the text displayed by ReplayBook is contained in one strings file: `ReplayBook/src/Rofl.UI.Main/Resources/Strings/en.xaml`. The file is in XML format, so the text that would need to be translated is between the two tags.
 
 For example, here is how it would look translating a single value:
 
