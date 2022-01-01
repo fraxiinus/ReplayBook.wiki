@@ -4,7 +4,7 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 
 | **Language**           | **Status** | **Contributor(s)** |
 |--------------------|--------------------|-------------|
-| Chinese Simplified - 简体中文 | 88% complete | @ASTWY, @awter |
+| Chinese Simplified - 简体中文 | 100% complete | @ASTWY, @awter, @JerryLiew  |
 | French - Français | 100% complete | @grog12 |
 | German - Deutsch | 87% complete | @FlorianHugCH |
 | Portuguese - Português | 100% complete | @feikname |
