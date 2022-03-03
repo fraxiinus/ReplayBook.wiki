@@ -1,347 +1,348 @@
-|key                                          |en.xaml|de.xaml|es.xaml|fr.xaml|pt.xaml|zh-Hans.xaml|
-|---------------------------------------------|-------|-------|-------|-------|-------|------------|
-|ProgramName                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|SearchDefaultText                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|MoreButtonText                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|LoadMoreButtonText                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|LoadingMessageReplay                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|LoadingMessageExecutables                    | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|LoadingMessageThumbnails                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|LoadingMessageErrors                         | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|LoadingFailureTitle                          | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|LoadingFailureSubtitle                       | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|CloseText                                    | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|YesText                                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|NoText                                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|CopyText                                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|CheckText                                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|CrossText                                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|BlueTeamText                                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RedTeamText                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ScoreboardTabText                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RunesTabText                                 | ✔     | ❌     | ✔     | ✔     | ✔     | ✔          |
-|StatsTabText                                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|BlankDetailMessageText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|FailedToLoadReplayText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|Victory                                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|BlueVictory                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RedVictory                                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ErrorTitle                                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ConfirmTitle                                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ConfirmText                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ReplaySupported                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ReplayUnsupported                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ReplayPlayExceptionTitle                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|NoReplaysFoundTitle                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|MissingPathTitle                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|MissingPathText                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|GeneralSettingsItemText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|UpdatesSettingsItemText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AppearanceSettingsItemText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ReplaySettingsItemText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RequestSettingsItemText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutablesSettingsItemText                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AboutSettingsItemText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|LanguageLabelText                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PlayerMarkerLabelText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PlayerMarkerStyleLabel                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PlayerMarkerStyleOption1                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PlayerMarkerStyleOption2                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PlayerMarkerWindowText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PlayerMarkerNameLabelText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PlayerMarkerNoteLabelText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PlayerMarkerColorLabelText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PlayerMarkerAlreadyExistsErrorText           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PlayerMarkerNameIsEmptyErrorText             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|FileAssociationLabelText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|FileAssociationButtonText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|FileAssociationMessageTitleText              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|FileAssociationMessageBodyText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|FileActionOption1                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|FileActionOption2                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|MiscBehaviorLabelText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PlayConfirmCheckboxText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ReplayRenameCheckboxText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|UpdatesLabelText                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AutoUpdateCheckboxText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|CheckUpdatesButtonText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|UpdateAvailableText                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|UpdateAvailableNotifText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|UpdateAvailableNotifButton                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|GitHubReleasesLink                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|OpenGitHubButtonText                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|UpdateExceptionTitleText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|UpdateHTTPExceptionBodyText                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|UpdateGitHubErrorBodyText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|UpdateMostRecentTitleText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|UpdateMostRecentBodyText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|UpdateNewerTitleText                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|UpdateNewerBodyText                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AppearanceThemeModeTitle                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AppearanceThemeMode0                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AppearanceThemeMode1                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AppearanceThemeMode2                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AppearanceThemeAccentTitle                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AppearanceThemeResetColorText                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AppearanceThemeDefaultAccentNote             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AppearanceThemeCustomAccentNote              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableFoldersLabelText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableFoldersInfoText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableFoldersSearchButtonText            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableFoldersSearchResultTitleText       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableFoldersSearchResultLabelText       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableFoldersSearchResultErrorText       | ✔     | ❌     | ✔     | ✔     | ✔     | ✔          |
-|ExecutablesLabelText                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableSelectFolderDialogText             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableDetailWindowText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableSelectDialogText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableSelectInvalidErrorText             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableSelectInvalidErrorTitle            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableSaveNullText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableSaveNullTitle                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableSelectWindowTitleText              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableNotFoundErrorTitle                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableNotFoundErrorText                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ReplayPlayConfirmTitle                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ReplayPlayConfirmOptOut                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableDetailTargetPath                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableDetailName                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableDetailCustomLocale                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableDetailLocale                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableDetailLocaleInfo                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableDetailLaunchArgs                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableDetailPropertyStartPath            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableDetailPropertyPatch                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExecutableDetailPropertyModified             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|SourceFoldersLabelText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|SourceFoldersInfoText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|SourceFoldersWindowText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|SourceFoldersAlreadyExistsErrorText          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|SourceFoldersAlreadyExistsErrorTitle         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ReplayItemsPerPage                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ReplayDatabaseText                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ReplayDatabaseSize                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ReplayDatabaseClearButton                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RequestsDownloadAllLabel                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RequestsCacheLabel                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RequestsCacheItemsSize                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RequestsCacheChampsSize                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RequestsCacheRunesSize                       | ✔     | ❌     | ✔     | ✔     | ✔     | ✔          |
-|RequestsCacheClearItemsButton                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RequestsCacheClearChampsButton               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RequestsCacheClearRunesButton                | ✔     | ❌     | ✔     | ✔     | ✔     | ✔          |
-|RequestsCacheCloseToDeleteTitle              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RequestsCacheCloseToDelete                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RequestsAdvancedLabel                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DataDragonBaseUrlLabelText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DataDragonChampionUrlLabelText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DataDragonItemUrlLabelText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DataDragonMapUrlLabelText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|Name                                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|Author                                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|GitHubLink                                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DiscordInviteButton                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DiscordInviteLink                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|EggEggEgg                                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|LicenseText                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|LicenseLink                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AcknowledgementText                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AcknowledgementButtonText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AcknowledgementWindowTitleText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|OKButtonText                                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AddButtonText                                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|EditButtonText                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RemoveButtonText                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|SaveButtonText                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|CancelButtonText                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|BrowseButtonText                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|SelectButtonText                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|CombatGroupHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ChampionsKilledHeaderText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DeathsHeaderText                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AssistsHeaderText                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|LargestKillingSpreeHeaderText                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|KillingSpreesHeaderText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|LargestMultiKillHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|BountyLevelHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DoubleKillsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TripleKillsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|QuadraKillsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PentaKillsHeaderText                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|UnrealKillsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|CrowdControlScoreHeaderText                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TotalTimeCrowdControlDealtHeaderText         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DamageDealtGroupHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TotalDamageDealtToChampionsHeaderText        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PhysicalDamageDealtToChampionsHeaderText     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|MagicDamageDealtToChampionsHeaderText        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TrueDamageDealtToChampionsHeaderText         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TotalDamageDealtHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PhysicalDamageDealtHeaderText                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|MagicDamageDealtHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TrueDamageDealtHeaderText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|LargestCriticalStrikeHeaderText              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TotalDamageToTurretsHeaderText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TotalDamageToObjectivesHeaderText            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DamageTakenAndHealedGroupHeaderText          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TotalHealingDoneHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TotalHealingDoneToTeammatesHeaderText        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TotalUnitsHealedHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TotalDamageShieldedToTeammatesHeaderText     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TotalDamageTakenHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PhysicalDamageTakenHeaderText                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|MagicDamageTakenHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TrueDamageTakenHeaderText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TotalDamageSelfMitigatedHeaderText           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|VisionGroupHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|VisionScoreHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WardsPlacedHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WardsKilledHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|VisionWardsPurchasedHeaderText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|IncomeGroupHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|GoldEarnedHeaderText                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|GoldSpentHeaderText                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ItemsPurchasedHeaderText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ConsumablesPurchasedHeaderText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|MinionsKilledHeaderText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|NeutralMinionsKilledHeaderText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|NeutralMinionsKilledFromOwnJungleHeaderText  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|NeutralMinionsKilledFromEnemyJungleHeaderText| ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ObjectivesGroupHeaderText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TotalExperienceHeaderText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TurretsKilledHeaderText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|InhibitorsKilledHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ObjectivesStolenHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|BaronsKilledHeaderText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DragonsKilledHeaderText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|LongestTimeSpentAliveHeaderText              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TotalTimeSpentDeadHeaderText                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|LastHitNexusHeaderText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ToxicityGroupHeaderText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TimeSpentDisconnectedHeaderText              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TimeOfLastDisconnectHeaderText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PlayersMutedHeaderText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|MutedByPlayersHeaderText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PingHeaderText                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|TeamEarlySurrenderedHeaderText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WasAFKHeaderText                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WasAFKAfterFailedSurrenderHeaderText         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WasEarlySurrenderAccompliceHeaderText        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|MiscGroupHeaderText                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|Spell1CastsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|Spell2CastsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|Spell3CastsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|Spell4CastsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|SummonerSpell1CastsHeaderText                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|SummonerSpell2CastsHeaderText                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|IndividualPositionHeaderText                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|SortToolTip                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RefreshToolTip                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|SettingsToolTip                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|PlayReplayToolTip                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AlreadyPlayingToolTip                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|CannotPlayToolTip                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|MoreToolTip                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|FileDateToolTip                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|MatchIdToolTip                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|FileSizeToolTip                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|MapNameToolTip                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|GameVersionToolTip                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|LevelToolTip                                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|KillsToolTip                                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DeathsToolTip                                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|AssistsToolTip                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|CreepScoreToolTip                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|GoldEarnedToolTip                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|NameAsc                                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|NameDesc                                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DateAsc                                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DateDesc                                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|SizeAsc                                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|SizeDesc                                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|OpenNewWindow                                | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|OpenContainingFolder                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ExportReplayData                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RenameReplayFile                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DeleteReplayFile                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RefreshReplayList                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ErdTitle                                     | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdTitleAdvanced                             | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdLandingSubtitle                           | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdLandingStart                              | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdLandingPreset                             | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdLandingAdvanced                           | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdLandingEverything                         | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPlayersSubtitle                           | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPlayersManual                             | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPlayersMarkers                            | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPlayersAll                                | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdAttributesSubtitle                        | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdAttributesFilter                          | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdFinishFormatHeading                       | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdFinishFormatCsv                           | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdFinishFormatNormalize                     | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdFinishJsonHeading                         | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdFinishJsonMatchId                         | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdFinishJsonDuration                        | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdFinishJsonVersion                         | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPreviewTitle                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ErdSelectAllItems                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ErdDeselectAllItems                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ErdExportButtonText                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ErdExportDialogTitle                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ErdFailedToSave                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|ErdPresetSave                                | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPresetLoad                                | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPresetLoadbutton                          | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPresetLoadTitle                           | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPresetSaveTitle                           | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPresetName                                | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPresetProperties                          | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPresetPlayers                             | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPresetAttributes                          | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPresetOverwrite                           | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPresetExists                              | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPresetExistsNotify                        | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPresetFailed                              | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|ErdPresetSavedTitle                          | ✔     | ❌     | ❌     | ✔     | ✔     | ✔          |
-|WswWindowTitleText                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswPreviousText                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswPreviousDisabled                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswNextText                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswNextDisabled                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswSkipText                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswSkipDisabled                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswDownloadMissingError                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswDownloadNoSelectionError                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswIntroFrameTitle                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswReplaysFrameTitle                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswExecutablesFrameTitle                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswRegionFrameTitle                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswDownloadFrameTitle                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswFinishedFrameTitle                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswIntroductionTitle                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswIntroductionBody                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswRegionTitle                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswRegionBody                                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswExecutablesTitle                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswExecutablesBody                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswExecutablesHint                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswExecutablesRegisterList                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswExecutablesRegisterListEmpty              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswReplaysTitle                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswReplaysBody                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswReplaysHint                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswDownloadTitle                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswDownloadBody                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswDownloadChampionsText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswDownloadItemsText                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswDownloadRunesText                         | ✔     | ❌     | ✔     | ✔     | ✔     | ✔          |
-|WswDownloadButton                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswDownloadFinished                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswFinishTitle                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswFinishBody                                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|WswFinishButton                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RenameFlyoutEmptyError                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|RenameFlyoutNotFoundError                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
-|DeleteFlyoutLabel                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          |
+|key                                          |en.xaml|de.xaml|es.xaml|fr.xaml|pt.xaml|zh-Hans.xaml|zh_Hant.xaml|
+|---------------------------------------------|-------|-------|-------|-------|-------|------------|------------|
+|ProgramName                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|SearchDefaultText                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|MoreButtonText                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|LoadMoreButtonText                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|LoadingMessageReplay                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|LoadingMessageExecutables                    | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|LoadingMessageThumbnails                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|LoadingMessageErrors                         | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|LoadingFailureTitle                          | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|LoadingFailureSubtitle                       | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|CloseText                                    | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|YesText                                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|NoText                                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|CopyText                                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|CheckText                                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|CrossText                                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|BlueTeamText                                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RedTeamText                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ScoreboardTabText                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RunesTabText                                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|StatsTabText                                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|BlankDetailMessageText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|FailedToLoadReplayText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|Victory                                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|BlueVictory                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RedVictory                                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ErrorTitle                                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ConfirmTitle                                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ConfirmText                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ReplaySupported                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ReplayUnsupported                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ReplayPlayExceptionTitle                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|NoReplaysFoundTitle                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|MissingPathTitle                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|MissingPathText                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|GeneralSettingsItemText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|UpdatesSettingsItemText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AppearanceSettingsItemText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ReplaySettingsItemText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RequestSettingsItemText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutablesSettingsItemText                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AboutSettingsItemText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|LanguageLabelText                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PlayerMarkerLabelText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PlayerMarkerStyleLabel                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PlayerMarkerStyleOption1                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PlayerMarkerStyleOption2                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PlayerMarkerWindowText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PlayerMarkerNameLabelText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PlayerMarkerNoteLabelText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PlayerMarkerColorLabelText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PlayerMarkerAlreadyExistsErrorText           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PlayerMarkerNameIsEmptyErrorText             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|FileAssociationLabelText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|FileAssociationButtonText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|FileAssociationMessageTitleText              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|FileAssociationMessageBodyText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|FileActionOption1                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|FileActionOption2                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|MiscBehaviorLabelText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PlayConfirmCheckboxText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ReplayRenameCheckboxText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|UpdatesLabelText                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AutoUpdateCheckboxText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|CheckUpdatesButtonText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|UpdateAvailableText                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|UpdateAvailableNotifText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|UpdateAvailableNotifButton                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|GitHubReleasesLink                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|OpenGitHubButtonText                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|UpdateExceptionTitleText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|UpdateHTTPExceptionBodyText                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|UpdateGitHubErrorBodyText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|UpdateMostRecentTitleText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|UpdateMostRecentBodyText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|UpdateNewerTitleText                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|UpdateNewerBodyText                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AppearanceThemeModeTitle                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AppearanceThemeMode0                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AppearanceThemeMode1                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AppearanceThemeMode2                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AppearanceThemeAccentTitle                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AppearanceThemeResetColorText                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AppearanceThemeDefaultAccentNote             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AppearanceThemeCustomAccentNote              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableFoldersLabelText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableFoldersInfoText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableFoldersSearchButtonText            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableFoldersSearchResultTitleText       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableFoldersSearchResultLabelText       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableFoldersSearchResultErrorText       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutablesLabelText                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableSelectFolderDialogText             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableDetailWindowText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableSelectDialogText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableSelectInvalidErrorText             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableSelectInvalidErrorTitle            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableSaveNullText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableSaveNullTitle                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableSelectWindowTitleText              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableNotFoundErrorTitle                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableNotFoundErrorText                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ReplayPlayConfirmTitle                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ReplayPlayConfirmOptOut                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableDetailTargetPath                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableDetailName                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableDetailCustomLocale                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableDetailLocale                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableDetailLocaleInfo                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableDetailLaunchArgs                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableDetailPropertyStartPath            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableDetailPropertyPatch                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExecutableDetailPropertyModified             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|SourceFoldersLabelText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|SourceFoldersInfoText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|SourceFoldersWindowText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|SourceFoldersAlreadyExistsErrorText          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|SourceFoldersAlreadyExistsErrorTitle         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ReplayItemsPerPage                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ReplayDatabaseText                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ReplayDatabaseSize                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ReplayDatabaseClearButton                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RequestsDownloadAllLabel                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RequestsCacheLabel                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RequestsCacheItemsSize                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RequestsCacheChampsSize                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RequestsCacheRunesSize                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RequestsCacheClearItemsButton                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RequestsCacheClearChampsButton               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RequestsCacheClearRunesButton                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RequestsCacheCloseToDeleteTitle              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RequestsCacheCloseToDelete                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RequestsAdvancedLabel                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DataDragonBaseUrlLabelText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DataDragonChampionUrlLabelText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DataDragonItemUrlLabelText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DataDragonMapUrlLabelText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|Name                                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|Author                                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|GitHubLink                                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DiscordInviteButton                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DiscordInviteLink                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|EggEggEgg                                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|LicenseText                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|LicenseLink                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AcknowledgementText                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AcknowledgementButtonText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AcknowledgementWindowTitleText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|OKButtonText                                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AddButtonText                                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|EditButtonText                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RemoveButtonText                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|SaveButtonText                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|CancelButtonText                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|BrowseButtonText                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|SelectButtonText                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|CombatGroupHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ChampionsKilledHeaderText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DeathsHeaderText                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AssistsHeaderText                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|LargestKillingSpreeHeaderText                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|KillingSpreesHeaderText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|LargestMultiKillHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|BountyLevelHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DoubleKillsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TripleKillsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|QuadraKillsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PentaKillsHeaderText                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|UnrealKillsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|CrowdControlScoreHeaderText                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TotalTimeCrowdControlDealtHeaderText         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DamageDealtGroupHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TotalDamageDealtToChampionsHeaderText        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PhysicalDamageDealtToChampionsHeaderText     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|MagicDamageDealtToChampionsHeaderText        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TrueDamageDealtToChampionsHeaderText         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TotalDamageDealtHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PhysicalDamageDealtHeaderText                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|MagicDamageDealtHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TrueDamageDealtHeaderText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|LargestCriticalStrikeHeaderText              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TotalDamageToTurretsHeaderText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TotalDamageToObjectivesHeaderText            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DamageTakenAndHealedGroupHeaderText          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TotalHealingDoneHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TotalHealingDoneToTeammatesHeaderText        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TotalUnitsHealedHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TotalDamageShieldedToTeammatesHeaderText     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TotalDamageTakenHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PhysicalDamageTakenHeaderText                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|MagicDamageTakenHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TrueDamageTakenHeaderText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TotalDamageSelfMitigatedHeaderText           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|VisionGroupHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|VisionScoreHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WardsPlacedHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WardsKilledHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|VisionWardsPurchasedHeaderText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|IncomeGroupHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|GoldEarnedHeaderText                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|GoldSpentHeaderText                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ItemsPurchasedHeaderText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ConsumablesPurchasedHeaderText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|MinionsKilledHeaderText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|NeutralMinionsKilledHeaderText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|NeutralMinionsKilledFromOwnJungleHeaderText  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|NeutralMinionsKilledFromEnemyJungleHeaderText| ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ObjectivesGroupHeaderText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TotalExperienceHeaderText                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TurretsKilledHeaderText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|InhibitorsKilledHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ObjectivesStolenHeaderText                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|BaronsKilledHeaderText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DragonsKilledHeaderText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|LongestTimeSpentAliveHeaderText              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TotalTimeSpentDeadHeaderText                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|LastHitNexusHeaderText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ToxicityGroupHeaderText                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TimeSpentDisconnectedHeaderText              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TimeOfLastDisconnectHeaderText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PlayersMutedHeaderText                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|MutedByPlayersHeaderText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PingHeaderText                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|TeamEarlySurrenderedHeaderText               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WasAFKHeaderText                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WasAFKAfterFailedSurrenderHeaderText         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WasEarlySurrenderAccompliceHeaderText        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|MiscGroupHeaderText                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|Spell1CastsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|Spell2CastsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|Spell3CastsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|Spell4CastsHeaderText                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|SummonerSpell1CastsHeaderText                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|SummonerSpell2CastsHeaderText                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|IndividualPositionHeaderText                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|SortToolTip                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RefreshToolTip                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|SettingsToolTip                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|PlayReplayToolTip                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AlreadyPlayingToolTip                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|CannotPlayToolTip                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|MoreToolTip                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|FileDateToolTip                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|MatchIdToolTip                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|FileSizeToolTip                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|MapNameToolTip                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|GameVersionToolTip                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|LevelToolTip                                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|KillsToolTip                                 | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DeathsToolTip                                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|AssistsToolTip                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|CreepScoreToolTip                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|GoldEarnedToolTip                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|NameAsc                                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|NameDesc                                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DateAsc                                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DateDesc                                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|SizeAsc                                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|SizeDesc                                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|OpenNewWindow                                | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|OpenContainingFolder                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ExportReplayData                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RenameReplayFile                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DeleteReplayFile                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RefreshReplayList                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ErdTitle                                     | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdTitleAdvanced                             | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdLandingSubtitle                           | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdLandingStart                              | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdLandingPreset                             | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdLandingAdvanced                           | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdLandingEverything                         | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPlayersSubtitle                           | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPlayersManual                             | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPlayersMarkers                            | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPlayersAll                                | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdAttributesSubtitle                        | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdAttributesFilter                          | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdFinishFormatHeading                       | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdFinishFormatCsv                           | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdFinishFormatNormalize                     | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdFinishJsonHeading                         | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdFinishJsonMatchId                         | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdFinishJsonDuration                        | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdFinishJsonVersion                         | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPreviewTitle                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ErdSelectAllItems                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ErdDeselectAllItems                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ErdExportButtonText                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ErdExportDialogTitle                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ErdFailedToSave                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|ErdPresetSave                                | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPresetLoad                                | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPresetLoadbutton                          | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPresetLoadTitle                           | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPresetSaveTitle                           | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPresetName                                | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPresetProperties                          | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPresetPlayers                             | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPresetAttributes                          | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPresetOverwrite                           | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPresetExists                              | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPresetExistsNotify                        | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPresetInvalidNotify                       | ✔     | ✔     | ❌     | ❌     | ❌     | ❌          | ❌          |
+|ErdPresetFailed                              | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|ErdPresetSavedTitle                          | ✔     | ✔     | ❌     | ✔     | ✔     | ✔          | ✔          |
+|WswWindowTitleText                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswPreviousText                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswPreviousDisabled                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswNextText                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswNextDisabled                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswSkipText                                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswSkipDisabled                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswDownloadMissingError                      | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswDownloadNoSelectionError                  | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswIntroFrameTitle                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswReplaysFrameTitle                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswExecutablesFrameTitle                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswRegionFrameTitle                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswDownloadFrameTitle                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswFinishedFrameTitle                        | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswIntroductionTitle                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswIntroductionBody                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswRegionTitle                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswRegionBody                                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswExecutablesTitle                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswExecutablesBody                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswExecutablesHint                           | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswExecutablesRegisterList                   | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswExecutablesRegisterListEmpty              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswReplaysTitle                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswReplaysBody                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswReplaysHint                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswDownloadTitle                             | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswDownloadBody                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswDownloadChampionsText                     | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswDownloadItemsText                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswDownloadRunesText                         | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswDownloadButton                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswDownloadFinished                          | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswFinishTitle                               | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswFinishBody                                | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|WswFinishButton                              | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RenameFlyoutEmptyError                       | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|RenameFlyoutNotFoundError                    | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
+|DeleteFlyoutLabel                            | ✔     | ✔     | ✔     | ✔     | ✔     | ✔          | ✔          |
