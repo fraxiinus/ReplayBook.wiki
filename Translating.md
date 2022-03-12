@@ -5,7 +5,7 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 | **Language**           | **Missing lines** | **Contributor(s)** |
 |--------------------|--------------------|-------------|
 | Chinese Simplified - 简体中文 | 1 | @ASTWY, @awter, @JerryLiew  |
-| Chinese Traditional - 繁體中文 | 1 | N/A
+| Chinese Traditional - 繁體中文 | 1 | "N/A"
 | French - Français | 1 | @grog12 |
 | German - Deutsch | 0 | @FlorianHugCH, @xXLaokoonXx |
 | Portuguese - Português | 1 | @feikname |
