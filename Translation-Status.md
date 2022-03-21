@@ -303,7 +303,7 @@
 | ErdPresetOverwrite | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
 | ErdPresetExists | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
 | ErdPresetExistsNotify | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
-| ErdPresetInvalidNotify | ✔ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| ErdPresetInvalidNotify | ✔ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | ErdPresetFailed | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
 | ErdPresetSavedTitle | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
 | WswWindowTitleText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
