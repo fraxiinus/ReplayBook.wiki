@@ -4,8 +4,8 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 
 | **Language**           | **Missing lines** | **Contributor(s)** |
 |--------------------|--------------------|-------------|
-| Chinese Simplified - 简体中文 | <zh-Hans>0</zh-Hans> | "ASTWY", "awter", "JerryLiew"  |
-| Chinese Traditional - 繁體中文 | <zh-Hant>0</zh-Hant> | "N/A"
+| Chinese Simplified - 简体中文 | <zh-Hans>0</zh-Hans> | "ASTWY", "awter", "JerryLiew", "RichardNewb1e"  |
+| Chinese Traditional - 繁體中文 | <zh-Hant>0</zh-Hant> | "N/A", "RichardNewb1e"
 | French - Français | <fr>1</fr> | "grog12" |
 | German - Deutsch | <de>0</de> | "FlorianHugCH", "xXLaokoonXx" |
 | Portuguese - Português | <pt>1</pt> | "feikname" |
