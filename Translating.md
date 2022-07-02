@@ -11,7 +11,7 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 | Portuguese - Português | <pt>29</pt> | "feikname" |
 | Spanish - Español | <es>69</es> | "Catinaxo" |
 
-Table lasted updated: <updated>2022-07-01T00:36:07.522411Z</updated>
+Table lasted updated: <updated>2022-07-02T22:30:54.450948Z</updated>
 
 See the status of translations on the [Translation Status](https://github.com/fraxiinus/ReplayBook/wiki/Translation-Status) page.
 
