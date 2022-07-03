@@ -136,6 +136,7 @@
 | Settings__StaticData__ViewBundle__ChampLanguageLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Settings__StaticData__ViewBundle__ItemLanguageLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Settings__StaticData__ViewBundle__RuneLanguageLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Settings__StaticData__OpenDataFolder__Button | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | ReplayItemsPerPage | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ReplayDatabaseText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ReplayDatabaseSize | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -283,6 +284,7 @@
 | ExportReplayData | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | RenameReplayFile | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | DeleteReplayFile | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| ReplayItemControl__ContextMenu__LoadStaticData__Button | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | RefreshReplayList | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ErdTitle | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
 | ErdTitleAdvanced | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
