@@ -137,6 +137,8 @@
 | Settings__StaticData__ViewBundle__ItemLanguageLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Settings__StaticData__ViewBundle__RuneLanguageLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Settings__StaticData__OpenDataFolder__Button | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Settings__StaticData__RetryDownload__ErrorLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Settings__StaticData__RetryDownload__Button | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | ReplayItemsPerPage | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ReplayDatabaseText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ReplayDatabaseSize | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -356,12 +358,6 @@
 | WswReplaysHint | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Welcome__StaticData__Title | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Welcome__StaticData__Body | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Welcome__StaticData__DownloadProgress__StartLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Welcome__StaticData__DownloadProgress__PropertiesLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Welcome__StaticData__DownloadProgress__ImagesLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Welcome__StaticData__DownloadProgress__RuneLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Welcome__StaticData__DownloadProgress__FinishedLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Welcome__StaticData__DownloadProgress__CanceledLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | WswFinishTitle | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | WswFinishBody | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | WswFinishButton | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
