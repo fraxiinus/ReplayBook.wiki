@@ -38,6 +38,7 @@
 | General__DownloadButton | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | General__Downloading | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | General__ViewButton | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| General__ExitButton | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | GeneralSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | UpdatesSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | AppearanceSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
