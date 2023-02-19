@@ -4,14 +4,14 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 
 | **Language**           | **Missing lines** | **Contributor(s)** |
 |--------------------|--------------------|-------------|
-| Chinese Simplified - 简体中文 | <zh-Hans>0</zh-Hans> | "ASTWY", "awter", "JerryLiew", "RichardNewb1e"  |
-| Chinese Traditional - 繁體中文 | <zh-Hant>0</zh-Hant> | "N/A", "RichardNewb1e"
-| French - Français | <fr>28</fr> | "grog12" |
-| German - Deutsch | <de>27</de> | "FlorianHugCH", "xXLaokoonXx" |
-| Portuguese - Português | <pt>28</pt> | "feikname" |
-| Spanish - Español | <es>68</es> | "Catinaxo" |
+| Chinese Simplified - 简体中文 | <zh-Hans>3</zh-Hans> | "ASTWY", "awter", "JerryLiew", "RichardNewb1e"  |
+| Chinese Traditional - 繁體中文 | <zh-Hant>3</zh-Hant> | "N/A", "RichardNewb1e"
+| French - Français | <fr>31</fr> | "grog12" |
+| German - Deutsch | <de>30</de> | "FlorianHugCH", "xXLaokoonXx" |
+| Portuguese - Português | <pt>31</pt> | "feikname" |
+| Spanish - Español | <es>71</es> | "Catinaxo" |
 
-Table lasted updated: <updated>2023-02-18T22:10:05.457052Z</updated>
+Table lasted updated: <updated>2023-02-19T03:32:00.198512Z</updated>
 
 See the status of translations on the [Translation Status](https://github.com/fraxiinus/ReplayBook/wiki/Translation-Status) page.
 

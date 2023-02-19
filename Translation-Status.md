@@ -72,7 +72,6 @@
 | CheckUpdatesButtonText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | UpdateAvailableText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | UpdateAvailableNotifText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| GitHubReleasesLink | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | OpenGitHubButtonText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | UpdateExceptionTitleText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | UpdateHTTPExceptionBodyText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -106,6 +105,7 @@
 | ExecutableSelectWindowTitleText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ExecutableNotFoundErrorTitle | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ExecutableNotFoundErrorText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| ExecutableNotFoundDescriptionText | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | ReplayPlayConfirmTitle | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ReplayPlayConfirmOptOut | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ExecutableDetailTargetPath | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -164,10 +164,8 @@
 | Author | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | GitHubLink | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | DiscordInviteButton | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| DiscordInviteLink | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | EggEggEgg | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | LicenseText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| LicenseLink | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | AcknowledgementText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | AcknowledgementButtonText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | AcknowledgementWindowTitleText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -179,6 +177,7 @@
 | CancelButtonText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | BrowseButtonText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | SelectButtonText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| HelpButtonText | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | CombatGroupHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ChampionsKilledHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | DeathsHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -365,3 +364,7 @@
 | RenameFlyoutEmptyError | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | RenameFlyoutNotFoundError | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | DeleteFlyoutLabel | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| GitHubReleasesLink | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| LicenseLink | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| DiscordInviteLink | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Help_PlayingExpiredReplays | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
