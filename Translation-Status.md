@@ -163,7 +163,6 @@
 | DataDragonMapUrlLabelText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Name | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Author | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| GitHubLink | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | DiscordInviteButton | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | EggEggEgg | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | LicenseText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -367,7 +366,3 @@
 | RenameFlyoutEmptyError | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | RenameFlyoutNotFoundError | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | DeleteFlyoutLabel | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| GitHubReleasesLink | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| LicenseLink | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| DiscordInviteLink | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Help_PlayingExpiredReplays | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
