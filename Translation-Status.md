@@ -39,6 +39,7 @@
 | General__Downloading | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | General__ViewButton | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | General__ExitButton | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
+| General__GlobalExceptionHandler__Body | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | GeneralSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | UpdatesSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | AppearanceSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -178,6 +179,7 @@
 | BrowseButtonText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | SelectButtonText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | HelpButtonText | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| RetryButtonText | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | CombatGroupHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ChampionsKilledHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | DeathsHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -358,6 +360,7 @@
 | WswReplaysHint | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Welcome__StaticData__Title | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | Welcome__StaticData__Body | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
+| Welcome__StaticData__GenericError__Body | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | WswFinishTitle | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | WswFinishBody | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | WswFinishButton | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
