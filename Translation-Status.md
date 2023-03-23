@@ -142,6 +142,7 @@
 | Settings__StaticData__RetryDownload__ErrorLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | Settings__StaticData__RetryDownload__Button | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | ReplayItemsPerPage | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Settings__Replays__SearchMinimumScore__Label | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | ReplayDatabaseText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ReplayDatabaseSize | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ReplayDatabaseClearButton | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
