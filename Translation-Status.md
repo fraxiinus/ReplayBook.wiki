@@ -146,6 +146,7 @@
 | ReplayDatabaseText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ReplayDatabaseSize | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ReplayDatabaseClearButton | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Settings__Replays__ClearCacheRestartNow__Button | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | RequestsDownloadAllLabel | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | RequestsCacheLabel | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | RequestsCacheItemsSize | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
