@@ -307,6 +307,7 @@
 | ErdFinishFormatHeading | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
 | ErdFinishFormatCsv | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
 | ErdFinishFormatNormalize | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
+| ExportData__FinishPage__ApplyStaticData__Checkbox | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | ErdFinishJsonHeading | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
 | ErdFinishJsonMatchId | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
 | ErdFinishJsonDuration | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
