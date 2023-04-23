@@ -141,6 +141,8 @@
 | Settings__StaticData__OpenDataFolder__Button | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | Settings__StaticData__RetryDownload__ErrorLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | Settings__StaticData__RetryDownload__Button | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
+| Settings__StaticData__UseAppLanguage__Checkbox | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Settings__StaticData__BundleLanguage__ComboBoxLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | ReplayItemsPerPage | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Settings__Replays__SearchMinimumScore__Label | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | ReplayDatabaseText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
