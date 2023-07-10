@@ -39,7 +39,7 @@
 | General__Downloading | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | General__ViewButton | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | General__ExitButton | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
-| General__GlobalExceptionHandler__Body | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| General__GlobalExceptionHandler__Body | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | GeneralSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | UpdatesSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | AppearanceSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -106,7 +106,7 @@
 | ExecutableSelectWindowTitleText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ExecutableNotFoundErrorTitle | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ExecutableNotFoundErrorText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| ExecutableNotFoundDescriptionText | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| ExecutableNotFoundDescriptionText | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | ReplayPlayConfirmTitle | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ReplayPlayConfirmOptOut | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ExecutableDetailTargetPath | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -141,14 +141,14 @@
 | Settings__StaticData__OpenDataFolder__Button | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | Settings__StaticData__RetryDownload__ErrorLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | Settings__StaticData__RetryDownload__Button | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
-| Settings__StaticData__UseAppLanguage__Checkbox | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Settings__StaticData__BundleLanguage__ComboBoxLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Settings__StaticData__UseAppLanguage__Checkbox | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
+| Settings__StaticData__BundleLanguage__ComboBoxLabel | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | ReplayItemsPerPage | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Settings__Replays__SearchMinimumScore__Label | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Settings__Replays__SearchMinimumScore__Label | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | ReplayDatabaseText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ReplayDatabaseSize | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ReplayDatabaseClearButton | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Settings__Replays__ClearCacheRestartNow__Button | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Settings__Replays__ClearCacheRestartNow__Button | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | RequestsDownloadAllLabel | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | RequestsCacheLabel | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | RequestsCacheItemsSize | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -181,8 +181,8 @@
 | CancelButtonText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | BrowseButtonText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | SelectButtonText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| HelpButtonText | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| RetryButtonText | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| HelpButtonText | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
+| RetryButtonText | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | CombatGroupHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | ChampionsKilledHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | DeathsHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -309,7 +309,7 @@
 | ErdFinishFormatHeading | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
 | ErdFinishFormatCsv | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
 | ErdFinishFormatNormalize | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
-| ExportData__FinishPage__ApplyStaticData__Checkbox | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| ExportData__FinishPage__ApplyStaticData__Checkbox | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | ErdFinishJsonHeading | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
 | ErdFinishJsonMatchId | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
 | ErdFinishJsonDuration | ✔ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ |
@@ -364,7 +364,7 @@
 | WswReplaysHint | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Welcome__StaticData__Title | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | Welcome__StaticData__Body | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
-| Welcome__StaticData__GenericError__Body | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Welcome__StaticData__GenericError__Body | ❌ | ✔ | ❌ | ❌ | ❌ | ✔ | ✔ |
 | WswFinishTitle | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | WswFinishBody | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | WswFinishButton | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
