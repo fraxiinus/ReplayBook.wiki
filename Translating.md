@@ -6,7 +6,7 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 |--------------------|--------------------|-------------|
 | Chinese Simplified - 简体中文 | <zh-Hans>0</zh-Hans> | "ASTWY", "awter", "JerryLiew", "RichardNewb1e"  |
 | Chinese Traditional - 繁體中文 | <zh-Hant>0</zh-Hant> | "N/A", "RichardNewb1e"
-| French - Français | <fr>4</fr> | "grog12" |
+| French - Français | <fr>4</fr> | "grog12", "Nokatir" |
 | German - Deutsch | <de>37</de> | "FlorianHugCH", "xXLaokoonXx" |
 | Portuguese - Português | <pt>38</pt> | "feikname" |
 | Spanish - Español | <es>78</es> | "Catinaxo" |
