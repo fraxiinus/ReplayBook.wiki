@@ -4,13 +4,13 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 
 | **Language**           | **Missing lines** | **Contributor(s)** |
 |--------------------|--------------------|-------------|
-| Chinese Simplified - 简体中文 | <zh-Hans>0</zh-Hans> | "ASTWY", "awter", "JerryLiew", "RichardNewb1e"  |
-| Chinese Traditional - 繁體中文 | <zh-Hant>0</zh-Hant> | "N/A", "RichardNewb1e"
-| French - Français | <fr>4</fr> | "grog12", "Nokatir" |
-| German - Deutsch | <de>37</de> | "FlorianHugCH", "xXLaokoonXx" |
-| Portuguese - Português | <pt>38</pt> | "feikname" |
-| Spanish - Español | <es>78</es> | "Catinaxo" |
-| Turkish - Türkçe | <tr></tr> | "electrogu" |
+| Chinese Simplified - 简体中文 | <fx-zh-Hans>0</fx-zh-Hans> | "ASTWY", "awter", "JerryLiew", "RichardNewb1e"  |
+| Chinese Traditional - 繁體中文 | <fx-zh-Hant>0</fx-zh-Hant> | "N/A", "RichardNewb1e"
+| French - Français | <fx-fr>4</fx-fr> | "grog12", "Nokatir" |
+| German - Deutsch | <fx-de>37</fx-de> | "FlorianHugCH", "xXLaokoonXx" |
+| Portuguese - Português | <fx-pt>38</fx-pt> | "feikname" |
+| Spanish - Español | <fx-es>78</fx-es> | "Catinaxo" |
+| Turkish - Türkçe | <fx-tr></fx-tr> | "electrogu" |
 
 Table lasted updated: <updated>2023-09-03T01:13:31.869539Z</updated>
 
