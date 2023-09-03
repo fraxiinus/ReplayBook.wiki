@@ -10,6 +10,7 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 | German - Deutsch | <de>37</de> | "FlorianHugCH", "xXLaokoonXx" |
 | Portuguese - Português | <pt>38</pt> | "feikname" |
 | Spanish - Español | <es>78</es> | "Catinaxo" |
+| Turkish - Türkçe | <tr></tr> | "electrogu" |
 
 Table lasted updated: <updated>2023-09-03T01:13:31.869539Z</updated>
 
