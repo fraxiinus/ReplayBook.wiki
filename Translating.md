@@ -10,9 +10,9 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 | German - Deutsch | <fx-de>37</fx-de> | "FlorianHugCH", "xXLaokoonXx" |
 | Portuguese - Português | <fx-pt>38</fx-pt> | "feikname" |
 | Spanish - Español | <fx-es>78</fx-es> | "Catinaxo" |
-| Turkish - Türkçe | <fx-tr></fx-tr> | "electrogu" |
+| Turkish - Türkçe | <fx-tr>0</fx-tr> | "electrogu" |
 
-Table lasted updated: <updated>2023-09-03T01:13:31.869539Z</updated>
+Table lasted updated: <updated>2023-09-03T01:29:37.555946Z</updated>
 
 See the status of translations on the [Translation Status](https://github.com/fraxiinus/ReplayBook/wiki/Translation-Status) page.
 
