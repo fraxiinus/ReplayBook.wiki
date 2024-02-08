@@ -6,13 +6,13 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 |--------------------|--------------------|-------------|
 | Chinese Simplified - 简体中文 | <fx-zh-Hans>22</fx-zh-Hans> | "ASTWY", "awter", "JerryLiew", "RichardNewb1e"  |
 | Chinese Traditional - 繁體中文 | <fx-zh-Hant>22</fx-zh-Hant> | "N/A", "RichardNewb1e"
-| French - Français | <fx-fr>26</fx-fr> | "grog12", "Nokatir" |
+| French - Français | <fx-fr>0</fx-fr> | "grog12", "Nokatir" |
 | German - Deutsch | <fx-de>59</fx-de> | "FlorianHugCH", "xXLaokoonXx" |
 | Portuguese - Português | <fx-pt>60</fx-pt> | "feikname" |
 | Spanish - Español | <fx-es>100</fx-es> | "Catinaxo" |
 | Turkish - Türkçe | <fx-tr>22</fx-tr> | "electrogu" |
 
-Table lasted updated: <updated>2024-02-01T22:09:25.721591Z</updated>
+Table lasted updated: <updated>2024-02-08T03:38:01.944341Z</updated>
 
 See the status of translations on the [Translation Status](https://github.com/fraxiinus/ReplayBook/wiki/Translation-Status) page.
 
