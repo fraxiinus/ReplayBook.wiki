@@ -4,15 +4,15 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 
 | **Language**           | **Missing lines** | **Contributor(s)** |
 |--------------------|--------------------|-------------|
-| Chinese Simplified - 简体中文 | <fx-zh-Hans>22</fx-zh-Hans> | "ASTWY", "awter", "JerryLiew", "RichardNewb1e"  |
-| Chinese Traditional - 繁體中文 | <fx-zh-Hant>22</fx-zh-Hant> | "N/A", "RichardNewb1e"
-| French - Français | <fx-fr>0</fx-fr> | "grog12", "Nokatir" |
-| German - Deutsch | <fx-de>59</fx-de> | "FlorianHugCH", "xXLaokoonXx" |
-| Portuguese - Português | <fx-pt>25</fx-pt> | "feikname" |
-| Spanish - Español | <fx-es>100</fx-es> | "Catinaxo" |
-| Turkish - Türkçe | <fx-tr>22</fx-tr> | "electrogu" |
+| Chinese Simplified - 简体中文 | <fx-zh-Hans>24</fx-zh-Hans> | "ASTWY", "awter", "JerryLiew", "RichardNewb1e"  |
+| Chinese Traditional - 繁體中文 | <fx-zh-Hant>24</fx-zh-Hant> | "N/A", "RichardNewb1e"
+| French - Français | <fx-fr>2</fx-fr> | "grog12", "Nokatir" |
+| German - Deutsch | <fx-de>61</fx-de> | "FlorianHugCH", "xXLaokoonXx" |
+| Portuguese - Português | <fx-pt>27</fx-pt> | "feikname" |
+| Spanish - Español | <fx-es>102</fx-es> | "Catinaxo" |
+| Turkish - Türkçe | <fx-tr>24</fx-tr> | "electrogu" |
 
-Table lasted updated: <updated>2024-04-19T03:21:54.113912Z</updated>
+Table lasted updated: <updated>2024-06-07T03:50:00.194360Z</updated>
 
 See the status of translations on the [Translation Status](https://github.com/fraxiinus/ReplayBook/wiki/Translation-Status) page.
 

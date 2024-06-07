@@ -40,6 +40,8 @@
 | General__ViewButton | ❌ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | General__ExitButton | ❌ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | General__GlobalExceptionHandler__Body | ❌ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Main__VanguardWarning__Title | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Main__VanguardWarning__Body | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | GeneralSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | UpdatesSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | AppearanceSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
