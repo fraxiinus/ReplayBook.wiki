@@ -9,11 +9,11 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 | French - Français | <fx-fr>5</fx-fr> | "grog12", "Nokatir", "gzordrai" |
 | German - Deutsch | <fx-de>64</fx-de> | "FlorianHugCH", "xXLaokoonXx" |
 | Portuguese - Português | <fx-pt>30</fx-pt> | "feikname", "TroniPM" |
-| Russian - русский | <fx-ru>0</fx-ru> | "xnorxnorxnorxnor" |
+| Russian - русский | <fx-ru>5</fx-ru> | "xnorxnorxnorxnor" |
 | Spanish - Español | <fx-es>105</fx-es> | "Catinaxo" |
 | Turkish - Türkçe | <fx-tr>27</fx-tr> | "electrogu" |
 
-Table lasted updated: <updated>2024-07-01T03:24:33.839145Z</updated>
+Table lasted updated: <updated>2024-07-01T03:31:05.244209Z</updated>
 
 See the status of translations on the [Translation Status](https://github.com/fraxiinus/ReplayBook/wiki/Translation-Status) page.
 
