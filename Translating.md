@@ -4,11 +4,12 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 
 | **Language**           | **Missing lines** | **Contributor(s)** |
 |--------------------|--------------------|-------------|
-| Chinese Simplified - 简体中文 | <fx-zh-Hans>27</fx-zh-Hans> | "ASTWY", "awter", "JerryLiew", "RichardNewb1e"  |
-| Chinese Traditional - 繁體中文 | <fx-zh-Hant>27</fx-zh-Hant> | "N/A", "RichardNewb1e"
-| French - Français | <fx-fr>5</fx-fr> | "grog12", "Nokatir" |
+| Chinese Simplified - 简体中文 | <fx-zh-Hans>27</fx-zh-Hans> | "ASTWY", "awter", "JerryLiew", "RichardNewb1e", "magcicada"  |
+| Chinese Traditional - 繁體中文 | <fx-zh-Hant>27</fx-zh-Hant> | "N/A", "RichardNewb1e" |
+| French - Français | <fx-fr>5</fx-fr> | "grog12", "Nokatir", "gzordrai" |
 | German - Deutsch | <fx-de>64</fx-de> | "FlorianHugCH", "xXLaokoonXx" |
-| Portuguese - Português | <fx-pt>30</fx-pt> | "feikname" |
+| Portuguese - Português | <fx-pt>30</fx-pt> | "feikname", "TroniPM" |
+| Russian - русский | <fx-ru>0<fx-ru/> | "xnorxnorxnorxnor" |
 | Spanish - Español | <fx-es>105</fx-es> | "Catinaxo" |
 | Turkish - Türkçe | <fx-tr>27</fx-tr> | "electrogu" |
 
