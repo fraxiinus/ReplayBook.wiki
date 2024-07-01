@@ -9,7 +9,7 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 | French - Français | <fx-fr>5</fx-fr> | "grog12", "Nokatir", "gzordrai" |
 | German - Deutsch | <fx-de>64</fx-de> | "FlorianHugCH", "xXLaokoonXx" |
 | Portuguese - Português | <fx-pt>30</fx-pt> | "feikname", "TroniPM" |
-| Russian - русский | <fx-ru>0<fx-ru/> | "xnorxnorxnorxnor" |
+| Russian - русский | <fx-ru>0</fx-ru> | "xnorxnorxnorxnor" |
 | Spanish - Español | <fx-es>105</fx-es> | "Catinaxo" |
 | Turkish - Türkçe | <fx-tr>27</fx-tr> | "electrogu" |
 
