@@ -40,8 +40,8 @@
 | General__ViewButton | ❌ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | General__ExitButton | ❌ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | General__GlobalExceptionHandler__Body | ❌ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Main__VanguardWarning__Title | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Main__VanguardWarning__Body | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Main__VanguardWarning__Title | ❌ | ✔ | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Main__VanguardWarning__Body | ❌ | ✔ | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | GeneralSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | UpdatesSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | AppearanceSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -236,8 +236,8 @@
 | NeutralMinionsKilledHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | NeutralMinionsKilledFromOwnJungleHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | NeutralMinionsKilledFromEnemyJungleHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| GoldFromStructuresHeaderText | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| GoldFromTurretPlatesHeaderText | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| GoldFromStructuresHeaderText | ❌ | ✔ | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| GoldFromTurretPlatesHeaderText | ❌ | ✔ | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | ObjectivesGroupHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | TotalExperienceHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | TurretsKilledHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -248,7 +248,7 @@
 | LongestTimeSpentAliveHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | TotalTimeSpentDeadHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | LastHitNexusHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| TurretPlatesDestroyedHeaderText | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| TurretPlatesDestroyedHeaderText | ❌ | ✔ | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | ToxicityGroupHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | TimeSpentDisconnectedHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | TimeOfLastDisconnectHeaderText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
