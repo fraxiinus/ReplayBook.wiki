@@ -4,16 +4,16 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 
 | **Language**           | **Missing lines** | **Contributor(s)** |
 |--------------------|--------------------|-------------|
-| Chinese Simplified - 简体中文 | <fx-zh-Hans>27</fx-zh-Hans> | "ASTWY", "awter", "JerryLiew", "RichardNewb1e", "magcicada"  |
-| Chinese Traditional - 繁體中文 | <fx-zh-Hant>27</fx-zh-Hant> | "N/A", "RichardNewb1e" |
-| French - Français | <fx-fr>0</fx-fr> | "grog12", "Nokatir", "gzordrai" |
-| German - Deutsch | <fx-de>64</fx-de> | "FlorianHugCH", "xXLaokoonXx" |
-| Portuguese - Português | <fx-pt>30</fx-pt> | "feikname", "TroniPM" |
-| Russian - русский | <fx-ru>5</fx-ru> | "xnorxnorxnorxnor" |
-| Spanish - Español | <fx-es>105</fx-es> | "Catinaxo" |
-| Turkish - Türkçe | <fx-tr>27</fx-tr> | "electrogu" |
+| Chinese Simplified - 简体中文 | <fx-zh-Hans>28</fx-zh-Hans> | "ASTWY", "awter", "JerryLiew", "RichardNewb1e", "magcicada"  |
+| Chinese Traditional - 繁體中文 | <fx-zh-Hant>28</fx-zh-Hant> | "N/A", "RichardNewb1e" |
+| French - Français | <fx-fr>1</fx-fr> | "grog12", "Nokatir", "gzordrai" |
+| German - Deutsch | <fx-de>65</fx-de> | "FlorianHugCH", "xXLaokoonXx" |
+| Portuguese - Português | <fx-pt>31</fx-pt> | "feikname", "TroniPM" |
+| Russian - русский | <fx-ru>6</fx-ru> | "xnorxnorxnorxnor" |
+| Spanish - Español | <fx-es>106</fx-es> | "Catinaxo" |
+| Turkish - Türkçe | <fx-tr>28</fx-tr> | "electrogu" |
 
-Table lasted updated: <updated>2024-07-11T00:01:56.356688Z</updated>
+Table lasted updated: <updated>2024-07-29T00:02:58.210504Z</updated>
 
 See the status of translations on the [Translation Status](https://github.com/fraxiinus/ReplayBook/wiki/Translation-Status) page.
 

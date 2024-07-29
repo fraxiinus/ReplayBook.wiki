@@ -42,6 +42,7 @@
 | General__GlobalExceptionHandler__Body | ❌ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Main__VanguardWarning__Title | ❌ | ✔ | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Main__VanguardWarning__Body | ❌ | ✔ | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Main__VanguardDisable__Title | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | GeneralSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | UpdatesSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | AppearanceSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
