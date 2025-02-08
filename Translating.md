@@ -13,7 +13,7 @@ Thank you for making translation contributions to ReplayBook! Any help - includi
 | Spanish - Español | <fx-es>107</fx-es> | "Catinaxo" |
 | Turkish - Türkçe | <fx-tr>29</fx-tr> | "electrogu" |
 
-Table lasted updated: <updated>2025-02-03T23:37:27.250842Z</updated>
+Table lasted updated: <updated>2025-02-08T06:25:59.934882Z</updated>
 
 See the status of translations on the [Translation Status](https://github.com/fraxiinus/ReplayBook/wiki/Translation-Status) page.
 
