@@ -44,6 +44,8 @@
 | Main__VanguardWarning__Title | ❌ | ✔ | ❌ | ✔ | ❌ | ❌ | ✔ | ❌ | ❌ |
 | Main__VanguardWarning__Body | ❌ | ✔ | ❌ | ✔ | ❌ | ❌ | ✔ | ❌ | ❌ |
 | Main__VanguardDisable__Title | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ✔ | ❌ | ❌ |
+| Main__VanguardPermissionsError__Title | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Main__VanguardPermissionsError__Body | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | GeneralSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | UpdatesSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | AppearanceSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
