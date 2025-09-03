@@ -22,7 +22,7 @@
 | RunesTabText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | StatsTabText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | BlankDetailMessageText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| General__PreviewItem__FailedToLoadText | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ✔ | ❌ | ❌ |
+| General__PreviewItem__FailedToLoadText | ❌ | ✔ | ❌ | ✔ | ❌ | ❌ | ✔ | ❌ | ❌ |
 | FailedToLoadReplayText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Victory | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | BlueVictory | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -43,9 +43,9 @@
 | General__GlobalExceptionHandler__Body | ❌ | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Main__VanguardWarning__Title | ❌ | ✔ | ❌ | ✔ | ❌ | ❌ | ✔ | ❌ | ❌ |
 | Main__VanguardWarning__Body | ❌ | ✔ | ❌ | ✔ | ❌ | ❌ | ✔ | ❌ | ❌ |
-| Main__VanguardDisable__Title | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ✔ | ❌ | ❌ |
-| Main__VanguardPermissionsError__Title | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Main__VanguardPermissionsError__Body | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Main__VanguardDisable__Title | ❌ | ✔ | ❌ | ✔ | ❌ | ❌ | ✔ | ❌ | ❌ |
+| Main__VanguardPermissionsError__Title | ❌ | ✔ | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Main__VanguardPermissionsError__Body | ❌ | ✔ | ❌ | ✔ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | GeneralSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | UpdatesSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | AppearanceSettingsItemText | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
